@@ -149,8 +149,3 @@ A Power BI report is provided to visualize and analyze the results from both scr
 - Identification of licensing compliance risks
 - Summary dashboards for quick insights
 
----
-
-## 📝 License
-
-Internal use only - Microsoft Cloud Adoption Framework (CAF) tools.
